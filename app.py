@@ -3,7 +3,7 @@ import requests
 import re
 from datetime import datetime
 
-API_URL = "http://localhost:8000"  # your local backend
+API_URL = "https://satiric-news.onrender.com"  # your local backend
 
 st.set_page_config(page_title="PonnyMedia 🦄", page_icon="🦄", layout="wide")
 
