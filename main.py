@@ -6,9 +6,9 @@ from satirist import satirize
 app = FastAPI(title="Satirical News API")
 
 @app.get("/headlines")
-def headlines(category: str = "technology", country: str = "us", page_size: int = 5):
+def headlines(category: str = "technology", page_size: int = 5):
     try:
-        return get_headlines(category=category, country=country, page_size=page_size)
+        return get_headlines(category=category, page_size=page_size)
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
