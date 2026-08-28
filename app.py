@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API_URL = "http://localhost:8000"  # will change when we deploy
+API_URL = "https://satiric-news.onrender.com"  # will change when we deploy
 
 st.title("🗞️ Satirical News Generator")
 st.write("Pulls real headlines and rewrites them as satire.")
