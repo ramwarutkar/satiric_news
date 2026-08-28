@@ -155,9 +155,9 @@ CATEGORY_LABELS = {
 }
 
 STYLE_LABELS = {
-    "prime_time_panic": "🔥 Prime Time Panic",
-    "gupshup_junction": "👅 Gupshup Junction",
-    "open_mic_ollie": "🎤 Open Mic Ollie",
+    "prime_time_panic": "🔥 Nation Wants to Know",
+    "gupshup_junction": "👅 Om Gupshup",
+    "open_mic_ollie": "🎤 Kamra",
     "graha_gyan": "🔮 Graha Gyan"
 }
 
